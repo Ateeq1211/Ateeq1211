@@ -124,10 +124,7 @@ I enjoy solving real-world problems, exploring emerging technologies, and collab
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=slice&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Ateeq%20Ur%20Rehman&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20QA%20Engineer&descSize=18&descAlignY=58&animation=fadeIn" />
-  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:e0f2fe,50:bae6fd,100:7dd3fc&height=230&section=header&text=Ateeq%20Ur%20Rehman&fontSize=46&fontColor=0f2027&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20QA%20Engineer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
-</picture>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:2c5364&height=65&section=header&text=LET'S%20CONNECT&fontSize=25&fontColor=ffffff&fontAlignY=55" width="100%"/>
 
 <br/><br/>
 
