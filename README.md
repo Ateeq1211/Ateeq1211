@@ -1,10 +1,10 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Ateeq%20Ur%20Rehman&fontSize=46&fontColor=ffffff&fontAlignY=25&desc=Software%20Engineer%20%E2%80%A2%20QA%20Engineer&descSize=18&descAlignY=43&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Ateeq%20Ur%20Rehman&fontSize=46&fontColor=ffffff&fontAlignY=22&desc=Software%20Engineer%20%E2%80%A2%20QA%20Engineer&descSize=18&descAlignY=38&animation=fadeIn" width="100%" />
 
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1200&color=36BCF7&center=true&vCenter=true&repeat=true&width=650&height=45&lines=Full-Stack+Developer+%7C+MERN+%26+Next.js;Software+Quality+Assurance+Engineer;Building+Scalable+%26+Reliable+Applications;Clean+Code+%7C+Continuous+Learning" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1200&color=1686B5&center=true&vCenter=true&repeat=true&width=650&height=45&lines=Full-Stack+Developer+%7C+MERN+%26+Next.js;Software+Quality+Assurance+Engineer;Building+Scalable+%26+Reliable+Applications;Clean+Code+%7C+Continuous+Learning" />
 </a>
 
 <br/>
