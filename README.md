@@ -1,23 +1,16 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Ateeq%20Ur%20Rehman&fontSize=46&fontColor=ffffff&fontAlignY=25&desc=Software%20Engineer%20%E2%80%A2%20QA%20Engineer&descSize=18&descAlignY=43&animation=fadeIn" width="100%" />
-
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1200&color=36BCF7&center=true&vCenter=true&repeat=true&width=650&height=45&lines=Full-Stack+Developer+%7C+MERN+%26+Next.js;Software+Quality+Assurance+Engineer;Building+Scalable+%26+Reliable+Applications;Clean+Code+%7C+Continuous+Learning" />
-</a>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ateeq%20Ur%20Rehman&fontSize=46&fontColor=ffffff&fontAlignY=40&desc=Software%20Engineer%20%E2%80%A2%20QA%20Engineer&descSize=18&descAlignY=66&animation=fadeIn" width="100%" />
 
 <br/>
 
-<a href="https://www.linkedin.com/in/ateeq-ur-rehman-54830433b">
-<img src="https://img.shields.io/badge/LinkedIn-203A43?style=for-the-badge&logo=linkedin&logoColor=36BCF7"/>
-</a>
-<a href="mailto:ateequr9898@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-203A43?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
-</a>
-<a href="https://github.com/Ateeq1211">
-<img src="https://img.shields.io/badge/GitHub-203A43?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
-</a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1200&color=3A8FB7&center=true&vCenter=true&repeat=true&width=650&height=45&lines=Full-Stack+Developer+%7C+MERN+%26+Next.js;Software+Quality+Assurance+Engineer;Building+Scalable+%26+Reliable+Applications;Clean+Code+%7C+Continuous+Learning" /></a>
+
+<br/>
+
+<a href="https://www.linkedin.com/in/ateeq-ur-rehman-54830433b"><img src="https://img.shields.io/badge/LinkedIn-203A43?style=for-the-badge&logo=linkedin&logoColor=36BCF7"/></a>
+<a href="mailto:ateequr9898@gmail.com"><img src="https://img.shields.io/badge/Gmail-203A43?style=for-the-badge&logo=gmail&logoColor=EA4335"/></a>
+<a href="https://github.com/Ateeq1211"><img src="https://img.shields.io/badge/GitHub-203A43?style=for-the-badge&logo=github&logoColor=FFFFFF"/></a>
 
 </div>
 
